@@ -21,3 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "ShakaStreaming"
 include(":app")
+includeBuild("media")

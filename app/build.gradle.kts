@@ -45,7 +45,18 @@ dependencies {
     implementation(libs.core)
     androidTestImplementation(libs.junit)
 
-    implementation("com.google.android.exoplayer:exoplayer:2.19.1")
+//    implementation("com.google.android.exoplayer:exoplayer:2.19.1")
     androidTestImplementation("androidx.test:runner:1.6.1")
     androidTestImplementation("androidx.test:rules:1.6.1")
+
+// Phụ thuộc ngoài (vẫn cần)
+//    implementation("androidx.annotation:annotation:1.8.0")
+//    implementation("com.google.guava:guava:32.1.2-android")
+
+    implementation("androidx.media3:media3-exoplayer:1.8.0")
+    implementation("androidx.media3:media3-exoplayer-dash:1.8.0")
+    implementation("androidx.media3:media3-transformer:1.8.0")
+    implementation("androidx.media3:media3-common:1.8.0")
+    implementation("androidx.media3:media3-effect:1.8.0")
+    implementation("androidx.media3:media3-ui:1.8.0")
 }

@@ -1,0 +1,100 @@
+// ========== Media3: Common ==========
+android_library {
+    name: "media3_common",
+    sdk_version: "current",
+
+    srcs: [
+        "libraries/common/src/main/java/**/*.java",
+        "libraries/common/src/main/java/**/*.kt",
+    ],
+
+    manifest: "libraries/common/src/main/AndroidManifest.xml",
+}
+
+// ========== Media3: Effect ==========
+android_library {
+    name: "media3_effect",
+    sdk_version: "current",
+
+    srcs: [
+        "libraries/effect/src/main/java/**/*.java",
+        "libraries/effect/src/main/java/**/*.kt",
+    ],
+
+    manifest: "libraries/effect/src/main/AndroidManifest.xml",
+
+    static_libs: [
+        "media3_common",
+    ],
+}
+
+// ========== Media3: ExoPlayer ==========
+android_library {
+    name: "media3_exoplayer",
+    sdk_version: "current",
+
+    srcs: [
+        "libraries/exoplayer/src/main/java/**/*.java",
+        "libraries/exoplayer/src/main/java/**/*.kt",
+    ],
+
+    manifest: "libraries/exoplayer/src/main/AndroidManifest.xml",
+
+    static_libs: [
+        "media3_common",
+    ],
+}
+
+// ========== Media3: ExoPlayer-Dash ==========
+android_library {
+    name: "media3_exoplayer_dash",
+    sdk_version: "current",
+
+    srcs: [
+        "libraries/exoplayer-dash/src/main/java/**/*.java",
+        "libraries/exoplayer-dash/src/main/java/**/*.kt",
+    ],
+
+    manifest: "libraries/exoplayer-dash/src/main/AndroidManifest.xml",
+
+    static_libs: [
+        "media3_common",
+        "media3_exoplayer",
+    ],
+}
+
+// ========== Media3: Transformer ==========
+android_library {
+    name: "media3_transformer",
+    sdk_version: "current",
+
+    srcs: [
+        "libraries/transformer/src/main/java/**/*.java",
+        "libraries/transformer/src/main/java/**/*.kt",
+    ],
+
+    manifest: "libraries/transformer/src/main/AndroidManifest.xml",
+
+    static_libs: [
+        "media3_common",
+        "media3_effect",
+    ],
+}
+
+// ========== Media3: UI ==========
+android_library {
+    name: "media3_ui",
+    sdk_version: "current",
+
+    srcs: [
+        "libraries/ui/src/main/java/**/*.java",
+        "libraries/ui/src/main/java/**/*.kt",
+    ],
+
+    manifest: "libraries/ui/src/main/AndroidManifest.xml",
+
+    static_libs: [
+        "media3_common",
+        "media3_exoplayer",
+    ],
+}

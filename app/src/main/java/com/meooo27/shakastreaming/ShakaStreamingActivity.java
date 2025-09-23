@@ -3,11 +3,12 @@ package com.meooo27.shakastreaming;
 import android.app.Activity;
 import android.content.Intent;
 import android.os.Bundle;
+import android.util.Log;
 
-import com.google.android.exoplayer2.ExoPlayer;
-import com.google.android.exoplayer2.PlaybackException;
-import com.google.android.exoplayer2.Player;
-import com.google.android.exoplayer2.ui.PlayerView;
+import androidx.media3.common.PlaybackException;
+import androidx.media3.common.Player;
+import androidx.media3.exoplayer.ExoPlayer;
+import androidx.media3.ui.PlayerView;
 
 public class ShakaStreamingActivity extends Activity {
 
@@ -44,6 +45,7 @@ public class ShakaStreamingActivity extends Activity {
 
             @Override
             public void onPlayerError(PlaybackException error) {
+                Log.e("hieu.ta", "Error: " + error);
                 shakaItem.result = ShakaMediaItem.ShakaResult.FAILED;
                 returnResult(Activity.RESULT_CANCELED, "FAIL: " + error.getMessage());
             }

@@ -1,6 +1,6 @@
 package com.meooo27.shakastreaming;
 
-import com.google.android.exoplayer2.MediaItem;
+import androidx.media3.common.MediaItem;
 
 import java.io.Serializable;
 

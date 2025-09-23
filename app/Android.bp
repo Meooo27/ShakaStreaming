@@ -1,0 +1,32 @@
+android_app {
+    name: "ShakaStreaming",
+    package_name: "com.meooo27.shakastreaming",
+
+    sdk_version: "current",
+    min_sdk_version: "21",
+    target_sdk_version: "34",
+
+    srcs: [
+        "src/main/java/**/*.java",
+        "src/main/java/**/*.kt",
+    ],
+
+    resource_dirs: ["src/main/res"],
+    manifest: "src/main/AndroidManifest.xml",
+
+    static_libs: [
+        "androidx.appcompat_appcompat",
+        "com.google.android.material_material",
+        "androidx.activity_activity",
+        "androidx.constraintlayout_constraintlayout",
+        "androidx.core_core-ktx",
+
+        // Media3 modules từ source
+        "media3_common",
+        "media3_exoplayer",
+        "media3_exoplayer_dash",
+        "media3_transformer",
+        "media3_effect",
+        "media3_ui",
+    ],
+}
