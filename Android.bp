@@ -1,0 +1,6 @@
+// Gốc của ShakaStreaming
+// Khai báo để Soong build cả app + media
+subdirs = [
+    "app",
+    "media",
+]
